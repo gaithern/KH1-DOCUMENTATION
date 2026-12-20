@@ -10,7 +10,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 0,17,Protect Chain,btltbl.bin,2E60,Resist 02 Fire,64,100
 0,17,Protect Chain,btltbl.bin,2E61,Resist 03 Blizzard,64,100
 0,17,Protect Chain,btltbl.bin,2E62,Resist 04 Thunder,64,100
-0,17,Protect Chain,btltbl.bin,2E63,Resist 05 Unknown,64,100
+0,17,Protect Chain,btltbl.bin,2E63,Resist 05 Dark,64,100
 0,17,Protect Chain,btltbl.bin,2E64,Resist 06 Unknown,64,100
 0,17,Protect Chain,btltbl.bin,2E65,Resist 07 Unknown,64,100
 0,17,Protect Chain,btltbl.bin,2E66,Resist 08 Percent HP,64,100
@@ -32,7 +32,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 1,18,Protera Chain,btltbl.bin,2E76,Resist 02 Fire,64,100
 1,18,Protera Chain,btltbl.bin,2E77,Resist 03 Blizzard,64,100
 1,18,Protera Chain,btltbl.bin,2E78,Resist 04 Thunder,64,100
-1,18,Protera Chain,btltbl.bin,2E79,Resist 05 Unknown,64,100
+1,18,Protera Chain,btltbl.bin,2E79,Resist 05 Dark,64,100
 1,18,Protera Chain,btltbl.bin,2E7A,Resist 06 Unknown,64,100
 1,18,Protera Chain,btltbl.bin,2E7B,Resist 07 Unknown,64,100
 1,18,Protera Chain,btltbl.bin,2E7C,Resist 08 Percent HP,64,100
@@ -54,7 +54,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 2,19,Protega Chain,btltbl.bin,2E8C,Resist 02 Fire,64,100
 2,19,Protega Chain,btltbl.bin,2E8D,Resist 03 Blizzard,64,100
 2,19,Protega Chain,btltbl.bin,2E8E,Resist 04 Thunder,64,100
-2,19,Protega Chain,btltbl.bin,2E8F,Resist 05 Unknown,64,100
+2,19,Protega Chain,btltbl.bin,2E8F,Resist 05 Dark,64,100
 2,19,Protega Chain,btltbl.bin,2E90,Resist 06 Unknown,64,100
 2,19,Protega Chain,btltbl.bin,2E91,Resist 07 Unknown,64,100
 2,19,Protega Chain,btltbl.bin,2E92,Resist 08 Percent HP,64,100
@@ -76,7 +76,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 3,20,Fire Ring,btltbl.bin,2EA2,Resist 02 Fire,50,80
 3,20,Fire Ring,btltbl.bin,2EA3,Resist 03 Blizzard,64,100
 3,20,Fire Ring,btltbl.bin,2EA4,Resist 04 Thunder,64,100
-3,20,Fire Ring,btltbl.bin,2EA5,Resist 05 Unknown,64,100
+3,20,Fire Ring,btltbl.bin,2EA5,Resist 05 Dark,64,100
 3,20,Fire Ring,btltbl.bin,2EA6,Resist 06 Unknown,64,100
 3,20,Fire Ring,btltbl.bin,2EA7,Resist 07 Unknown,64,100
 3,20,Fire Ring,btltbl.bin,2EA8,Resist 08 Percent HP,64,100
@@ -98,7 +98,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 4,21,Fira Ring,btltbl.bin,2EB8,Resist 02 Fire,50,80
 4,21,Fira Ring,btltbl.bin,2EB9,Resist 03 Blizzard,64,100
 4,21,Fira Ring,btltbl.bin,2EBA,Resist 04 Thunder,64,100
-4,21,Fira Ring,btltbl.bin,2EBB,Resist 05 Unknown,64,100
+4,21,Fira Ring,btltbl.bin,2EBB,Resist 05 Dark,64,100
 4,21,Fira Ring,btltbl.bin,2EBC,Resist 06 Unknown,64,100
 4,21,Fira Ring,btltbl.bin,2EBD,Resist 07 Unknown,64,100
 4,21,Fira Ring,btltbl.bin,2EBE,Resist 08 Percent HP,64,100
@@ -120,7 +120,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 5,22,Firaga Ring,btltbl.bin,2ECE,Resist 02 Fire,50,80
 5,22,Firaga Ring,btltbl.bin,2ECF,Resist 03 Blizzard,64,100
 5,22,Firaga Ring,btltbl.bin,2ED0,Resist 04 Thunder,64,100
-5,22,Firaga Ring,btltbl.bin,2ED1,Resist 05 Unknown,64,100
+5,22,Firaga Ring,btltbl.bin,2ED1,Resist 05 Dark,64,100
 5,22,Firaga Ring,btltbl.bin,2ED2,Resist 06 Unknown,64,100
 5,22,Firaga Ring,btltbl.bin,2ED3,Resist 07 Unknown,64,100
 5,22,Firaga Ring,btltbl.bin,2ED4,Resist 08 Percent HP,64,100
@@ -142,7 +142,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 6,23,Blizzard Ring,btltbl.bin,2EE4,Resist 02 Fire,64,100
 6,23,Blizzard Ring,btltbl.bin,2EE5,Resist 03 Blizzard,50,80
 6,23,Blizzard Ring,btltbl.bin,2EE6,Resist 04 Thunder,64,100
-6,23,Blizzard Ring,btltbl.bin,2EE7,Resist 05 Unknown,64,100
+6,23,Blizzard Ring,btltbl.bin,2EE7,Resist 05 Dark,64,100
 6,23,Blizzard Ring,btltbl.bin,2EE8,Resist 06 Unknown,64,100
 6,23,Blizzard Ring,btltbl.bin,2EE9,Resist 07 Unknown,64,100
 6,23,Blizzard Ring,btltbl.bin,2EEA,Resist 08 Percent HP,64,100
@@ -164,7 +164,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 7,24,Blizzara Ring,btltbl.bin,2EFA,Resist 02 Fire,64,100
 7,24,Blizzara Ring,btltbl.bin,2EFB,Resist 03 Blizzard,50,80
 7,24,Blizzara Ring,btltbl.bin,2EFC,Resist 04 Thunder,64,100
-7,24,Blizzara Ring,btltbl.bin,2EFD,Resist 05 Unknown,64,100
+7,24,Blizzara Ring,btltbl.bin,2EFD,Resist 05 Dark,64,100
 7,24,Blizzara Ring,btltbl.bin,2EFE,Resist 06 Unknown,64,100
 7,24,Blizzara Ring,btltbl.bin,2EFF,Resist 07 Unknown,64,100
 7,24,Blizzara Ring,btltbl.bin,2F00,Resist 08 Percent HP,64,100
@@ -186,7 +186,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 8,25,Blizzaga Ring,btltbl.bin,2F10,Resist 02 Fire,64,100
 8,25,Blizzaga Ring,btltbl.bin,2F11,Resist 03 Blizzard,50,80
 8,25,Blizzaga Ring,btltbl.bin,2F12,Resist 04 Thunder,64,100
-8,25,Blizzaga Ring,btltbl.bin,2F13,Resist 05 Unknown,64,100
+8,25,Blizzaga Ring,btltbl.bin,2F13,Resist 05 Dark,64,100
 8,25,Blizzaga Ring,btltbl.bin,2F14,Resist 06 Unknown,64,100
 8,25,Blizzaga Ring,btltbl.bin,2F15,Resist 07 Unknown,64,100
 8,25,Blizzaga Ring,btltbl.bin,2F16,Resist 08 Percent HP,64,100
@@ -208,7 +208,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 9,26,Thunder Ring,btltbl.bin,2F26,Resist 02 Fire,64,100
 9,26,Thunder Ring,btltbl.bin,2F27,Resist 03 Blizzard,64,100
 9,26,Thunder Ring,btltbl.bin,2F28,Resist 04 Thunder,50,80
-9,26,Thunder Ring,btltbl.bin,2F29,Resist 05 Unknown,64,100
+9,26,Thunder Ring,btltbl.bin,2F29,Resist 05 Dark,64,100
 9,26,Thunder Ring,btltbl.bin,2F2A,Resist 06 Unknown,64,100
 9,26,Thunder Ring,btltbl.bin,2F2B,Resist 07 Unknown,64,100
 9,26,Thunder Ring,btltbl.bin,2F2C,Resist 08 Percent HP,64,100
@@ -230,7 +230,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 10,27,Thundara Ring,btltbl.bin,2F3C,Resist 02 Fire,64,100
 10,27,Thundara Ring,btltbl.bin,2F3D,Resist 03 Blizzard,64,100
 10,27,Thundara Ring,btltbl.bin,2F3E,Resist 04 Thunder,50,80
-10,27,Thundara Ring,btltbl.bin,2F3F,Resist 05 Unknown,64,100
+10,27,Thundara Ring,btltbl.bin,2F3F,Resist 05 Dark,64,100
 10,27,Thundara Ring,btltbl.bin,2F40,Resist 06 Unknown,64,100
 10,27,Thundara Ring,btltbl.bin,2F41,Resist 07 Unknown,64,100
 10,27,Thundara Ring,btltbl.bin,2F42,Resist 08 Percent HP,64,100
@@ -252,7 +252,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 11,28,Thundaga Ring,btltbl.bin,2F52,Resist 02 Fire,64,100
 11,28,Thundaga Ring,btltbl.bin,2F53,Resist 03 Blizzard,64,100
 11,28,Thundaga Ring,btltbl.bin,2F54,Resist 04 Thunder,50,80
-11,28,Thundaga Ring,btltbl.bin,2F55,Resist 05 Unknown,64,100
+11,28,Thundaga Ring,btltbl.bin,2F55,Resist 05 Dark,64,100
 11,28,Thundaga Ring,btltbl.bin,2F56,Resist 06 Unknown,64,100
 11,28,Thundaga Ring,btltbl.bin,2F57,Resist 07 Unknown,64,100
 11,28,Thundaga Ring,btltbl.bin,2F58,Resist 08 Percent HP,64,100
@@ -274,7 +274,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 12,29,Ability Stud,btltbl.bin,2F68,Resist 02 Fire,64,100
 12,29,Ability Stud,btltbl.bin,2F69,Resist 03 Blizzard,64,100
 12,29,Ability Stud,btltbl.bin,2F6A,Resist 04 Thunder,64,100
-12,29,Ability Stud,btltbl.bin,2F6B,Resist 05 Unknown,64,100
+12,29,Ability Stud,btltbl.bin,2F6B,Resist 05 Dark,64,100
 12,29,Ability Stud,btltbl.bin,2F6C,Resist 06 Unknown,64,100
 12,29,Ability Stud,btltbl.bin,2F6D,Resist 07 Unknown,64,100
 12,29,Ability Stud,btltbl.bin,2F6E,Resist 08 Percent HP,64,100
@@ -296,7 +296,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 13,30,Guard Earring,btltbl.bin,2F7E,Resist 02 Fire,64,100
 13,30,Guard Earring,btltbl.bin,2F7F,Resist 03 Blizzard,64,100
 13,30,Guard Earring,btltbl.bin,2F80,Resist 04 Thunder,64,100
-13,30,Guard Earring,btltbl.bin,2F81,Resist 05 Unknown,64,100
+13,30,Guard Earring,btltbl.bin,2F81,Resist 05 Dark,64,100
 13,30,Guard Earring,btltbl.bin,2F82,Resist 06 Unknown,64,100
 13,30,Guard Earring,btltbl.bin,2F83,Resist 07 Unknown,64,100
 13,30,Guard Earring,btltbl.bin,2F84,Resist 08 Percent HP,64,100
@@ -318,7 +318,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 14,31,Master Earring,btltbl.bin,2F94,Resist 02 Fire,64,100
 14,31,Master Earring,btltbl.bin,2F95,Resist 03 Blizzard,64,100
 14,31,Master Earring,btltbl.bin,2F96,Resist 04 Thunder,64,100
-14,31,Master Earring,btltbl.bin,2F97,Resist 05 Unknown,64,100
+14,31,Master Earring,btltbl.bin,2F97,Resist 05 Dark,64,100
 14,31,Master Earring,btltbl.bin,2F98,Resist 06 Unknown,64,100
 14,31,Master Earring,btltbl.bin,2F99,Resist 07 Unknown,64,100
 14,31,Master Earring,btltbl.bin,2F9A,Resist 08 Percent HP,64,100
@@ -340,7 +340,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 15,32,Chaos Ring,btltbl.bin,2FAA,Resist 02 Fire,64,100
 15,32,Chaos Ring,btltbl.bin,2FAB,Resist 03 Blizzard,64,100
 15,32,Chaos Ring,btltbl.bin,2FAC,Resist 04 Thunder,64,100
-15,32,Chaos Ring,btltbl.bin,2FAD,Resist 05 Unknown,50,80
+15,32,Chaos Ring,btltbl.bin,2FAD,Resist 05 Dark,50,80
 15,32,Chaos Ring,btltbl.bin,2FAE,Resist 06 Unknown,64,100
 15,32,Chaos Ring,btltbl.bin,2FAF,Resist 07 Unknown,64,100
 15,32,Chaos Ring,btltbl.bin,2FB0,Resist 08 Percent HP,64,100
@@ -362,7 +362,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 16,33,Dark Ring,btltbl.bin,2FC0,Resist 02 Fire,64,100
 16,33,Dark Ring,btltbl.bin,2FC1,Resist 03 Blizzard,64,100
 16,33,Dark Ring,btltbl.bin,2FC2,Resist 04 Thunder,64,100
-16,33,Dark Ring,btltbl.bin,2FC3,Resist 05 Unknown,50,80
+16,33,Dark Ring,btltbl.bin,2FC3,Resist 05 Dark,50,80
 16,33,Dark Ring,btltbl.bin,2FC4,Resist 06 Unknown,64,100
 16,33,Dark Ring,btltbl.bin,2FC5,Resist 07 Unknown,64,100
 16,33,Dark Ring,btltbl.bin,2FC6,Resist 08 Percent HP,64,100
@@ -384,7 +384,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 17,34,Element Ring,btltbl.bin,2FD6,Resist 02 Fire,50,80
 17,34,Element Ring,btltbl.bin,2FD7,Resist 03 Blizzard,50,80
 17,34,Element Ring,btltbl.bin,2FD8,Resist 04 Thunder,50,80
-17,34,Element Ring,btltbl.bin,2FD9,Resist 05 Unknown,64,100
+17,34,Element Ring,btltbl.bin,2FD9,Resist 05 Dark,64,100
 17,34,Element Ring,btltbl.bin,2FDA,Resist 06 Unknown,64,100
 17,34,Element Ring,btltbl.bin,2FDB,Resist 07 Unknown,64,100
 17,34,Element Ring,btltbl.bin,2FDC,Resist 08 Percent HP,64,100
@@ -406,7 +406,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 18,35,Three Stars,btltbl.bin,2FEC,Resist 02 Fire,50,80
 18,35,Three Stars,btltbl.bin,2FED,Resist 03 Blizzard,50,80
 18,35,Three Stars,btltbl.bin,2FEE,Resist 04 Thunder,50,80
-18,35,Three Stars,btltbl.bin,2FEF,Resist 05 Unknown,64,100
+18,35,Three Stars,btltbl.bin,2FEF,Resist 05 Dark,64,100
 18,35,Three Stars,btltbl.bin,2FF0,Resist 06 Unknown,64,100
 18,35,Three Stars,btltbl.bin,2FF1,Resist 07 Unknown,64,100
 18,35,Three Stars,btltbl.bin,2FF2,Resist 08 Percent HP,64,100
@@ -428,7 +428,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 19,36,Power Chain,btltbl.bin,3002,Resist 02 Fire,64,100
 19,36,Power Chain,btltbl.bin,3003,Resist 03 Blizzard,64,100
 19,36,Power Chain,btltbl.bin,3004,Resist 04 Thunder,64,100
-19,36,Power Chain,btltbl.bin,3005,Resist 05 Unknown,64,100
+19,36,Power Chain,btltbl.bin,3005,Resist 05 Dark,64,100
 19,36,Power Chain,btltbl.bin,3006,Resist 06 Unknown,64,100
 19,36,Power Chain,btltbl.bin,3007,Resist 07 Unknown,64,100
 19,36,Power Chain,btltbl.bin,3008,Resist 08 Percent HP,64,100
@@ -450,7 +450,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 20,37,Golem Chain,btltbl.bin,3018,Resist 02 Fire,64,100
 20,37,Golem Chain,btltbl.bin,3019,Resist 03 Blizzard,64,100
 20,37,Golem Chain,btltbl.bin,301A,Resist 04 Thunder,64,100
-20,37,Golem Chain,btltbl.bin,301B,Resist 05 Unknown,64,100
+20,37,Golem Chain,btltbl.bin,301B,Resist 05 Dark,64,100
 20,37,Golem Chain,btltbl.bin,301C,Resist 06 Unknown,64,100
 20,37,Golem Chain,btltbl.bin,301D,Resist 07 Unknown,64,100
 20,37,Golem Chain,btltbl.bin,301E,Resist 08 Percent HP,64,100
@@ -472,7 +472,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 21,38,Titan Chain,btltbl.bin,302E,Resist 02 Fire,64,100
 21,38,Titan Chain,btltbl.bin,302F,Resist 03 Blizzard,64,100
 21,38,Titan Chain,btltbl.bin,3030,Resist 04 Thunder,64,100
-21,38,Titan Chain,btltbl.bin,3031,Resist 05 Unknown,64,100
+21,38,Titan Chain,btltbl.bin,3031,Resist 05 Dark,64,100
 21,38,Titan Chain,btltbl.bin,3032,Resist 06 Unknown,64,100
 21,38,Titan Chain,btltbl.bin,3033,Resist 07 Unknown,64,100
 21,38,Titan Chain,btltbl.bin,3034,Resist 08 Percent HP,64,100
@@ -494,7 +494,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 22,39,Energy Bangle,btltbl.bin,3044,Resist 02 Fire,64,100
 22,39,Energy Bangle,btltbl.bin,3045,Resist 03 Blizzard,64,100
 22,39,Energy Bangle,btltbl.bin,3046,Resist 04 Thunder,64,100
-22,39,Energy Bangle,btltbl.bin,3047,Resist 05 Unknown,64,100
+22,39,Energy Bangle,btltbl.bin,3047,Resist 05 Dark,64,100
 22,39,Energy Bangle,btltbl.bin,3048,Resist 06 Unknown,64,100
 22,39,Energy Bangle,btltbl.bin,3049,Resist 07 Unknown,64,100
 22,39,Energy Bangle,btltbl.bin,304A,Resist 08 Percent HP,64,100
@@ -516,7 +516,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 23,40,Angel Bangle,btltbl.bin,305A,Resist 02 Fire,64,100
 23,40,Angel Bangle,btltbl.bin,305B,Resist 03 Blizzard,64,100
 23,40,Angel Bangle,btltbl.bin,305C,Resist 04 Thunder,64,100
-23,40,Angel Bangle,btltbl.bin,305D,Resist 05 Unknown,64,100
+23,40,Angel Bangle,btltbl.bin,305D,Resist 05 Dark,64,100
 23,40,Angel Bangle,btltbl.bin,305E,Resist 06 Unknown,64,100
 23,40,Angel Bangle,btltbl.bin,305F,Resist 07 Unknown,64,100
 23,40,Angel Bangle,btltbl.bin,3060,Resist 08 Percent HP,64,100
@@ -538,7 +538,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 24,41,Gaia Bangle,btltbl.bin,3070,Resist 02 Fire,64,100
 24,41,Gaia Bangle,btltbl.bin,3071,Resist 03 Blizzard,64,100
 24,41,Gaia Bangle,btltbl.bin,3072,Resist 04 Thunder,64,100
-24,41,Gaia Bangle,btltbl.bin,3073,Resist 05 Unknown,64,100
+24,41,Gaia Bangle,btltbl.bin,3073,Resist 05 Dark,64,100
 24,41,Gaia Bangle,btltbl.bin,3074,Resist 06 Unknown,64,100
 24,41,Gaia Bangle,btltbl.bin,3075,Resist 07 Unknown,64,100
 24,41,Gaia Bangle,btltbl.bin,3076,Resist 08 Percent HP,64,100
@@ -560,7 +560,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 25,42,Magic Armlet,btltbl.bin,3086,Resist 02 Fire,64,100
 25,42,Magic Armlet,btltbl.bin,3087,Resist 03 Blizzard,64,100
 25,42,Magic Armlet,btltbl.bin,3088,Resist 04 Thunder,64,100
-25,42,Magic Armlet,btltbl.bin,3089,Resist 05 Unknown,64,100
+25,42,Magic Armlet,btltbl.bin,3089,Resist 05 Dark,64,100
 25,42,Magic Armlet,btltbl.bin,308A,Resist 06 Unknown,64,100
 25,42,Magic Armlet,btltbl.bin,308B,Resist 07 Unknown,64,100
 25,42,Magic Armlet,btltbl.bin,308C,Resist 08 Percent HP,64,100
@@ -582,7 +582,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 26,43,Rune Armlet,btltbl.bin,309C,Resist 02 Fire,64,100
 26,43,Rune Armlet,btltbl.bin,309D,Resist 03 Blizzard,64,100
 26,43,Rune Armlet,btltbl.bin,309E,Resist 04 Thunder,64,100
-26,43,Rune Armlet,btltbl.bin,309F,Resist 05 Unknown,64,100
+26,43,Rune Armlet,btltbl.bin,309F,Resist 05 Dark,64,100
 26,43,Rune Armlet,btltbl.bin,30A0,Resist 06 Unknown,64,100
 26,43,Rune Armlet,btltbl.bin,30A1,Resist 07 Unknown,64,100
 26,43,Rune Armlet,btltbl.bin,30A2,Resist 08 Percent HP,64,100
@@ -604,7 +604,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 27,44,Atlas Armlet,btltbl.bin,30B2,Resist 02 Fire,64,100
 27,44,Atlas Armlet,btltbl.bin,30B3,Resist 03 Blizzard,64,100
 27,44,Atlas Armlet,btltbl.bin,30B4,Resist 04 Thunder,64,100
-27,44,Atlas Armlet,btltbl.bin,30B5,Resist 05 Unknown,64,100
+27,44,Atlas Armlet,btltbl.bin,30B5,Resist 05 Dark,64,100
 27,44,Atlas Armlet,btltbl.bin,30B6,Resist 06 Unknown,64,100
 27,44,Atlas Armlet,btltbl.bin,30B7,Resist 07 Unknown,64,100
 27,44,Atlas Armlet,btltbl.bin,30B8,Resist 08 Percent HP,64,100
@@ -626,7 +626,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 28,45,Heartguard,btltbl.bin,30C8,Resist 02 Fire,64,100
 28,45,Heartguard,btltbl.bin,30C9,Resist 03 Blizzard,64,100
 28,45,Heartguard,btltbl.bin,30CA,Resist 04 Thunder,64,100
-28,45,Heartguard,btltbl.bin,30CB,Resist 05 Unknown,50,80
+28,45,Heartguard,btltbl.bin,30CB,Resist 05 Dark,50,80
 28,45,Heartguard,btltbl.bin,30CC,Resist 06 Unknown,64,100
 28,45,Heartguard,btltbl.bin,30CD,Resist 07 Unknown,64,100
 28,45,Heartguard,btltbl.bin,30CE,Resist 08 Percent HP,64,100
@@ -648,7 +648,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 29,46,Ribbon,btltbl.bin,30DE,Resist 02 Fire,50,80
 29,46,Ribbon,btltbl.bin,30DF,Resist 03 Blizzard,50,80
 29,46,Ribbon,btltbl.bin,30E0,Resist 04 Thunder,50,80
-29,46,Ribbon,btltbl.bin,30E1,Resist 05 Unknown,50,80
+29,46,Ribbon,btltbl.bin,30E1,Resist 05 Dark,50,80
 29,46,Ribbon,btltbl.bin,30E2,Resist 06 Unknown,64,100
 29,46,Ribbon,btltbl.bin,30E3,Resist 07 Unknown,64,100
 29,46,Ribbon,btltbl.bin,30E4,Resist 08 Percent HP,64,100
@@ -670,7 +670,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 30,47,Crystal Crown,btltbl.bin,30F4,Resist 02 Fire,64,100
 30,47,Crystal Crown,btltbl.bin,30F5,Resist 03 Blizzard,64,100
 30,47,Crystal Crown,btltbl.bin,30F6,Resist 04 Thunder,64,100
-30,47,Crystal Crown,btltbl.bin,30F7,Resist 05 Unknown,64,100
+30,47,Crystal Crown,btltbl.bin,30F7,Resist 05 Dark,64,100
 30,47,Crystal Crown,btltbl.bin,30F8,Resist 06 Unknown,64,100
 30,47,Crystal Crown,btltbl.bin,30F9,Resist 07 Unknown,64,100
 30,47,Crystal Crown,btltbl.bin,30FA,Resist 08 Percent HP,64,100
@@ -692,7 +692,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 31,48,Brave Warrior,btltbl.bin,310A,Resist 02 Fire,64,100
 31,48,Brave Warrior,btltbl.bin,310B,Resist 03 Blizzard,64,100
 31,48,Brave Warrior,btltbl.bin,310C,Resist 04 Thunder,64,100
-31,48,Brave Warrior,btltbl.bin,310D,Resist 05 Unknown,64,100
+31,48,Brave Warrior,btltbl.bin,310D,Resist 05 Dark,64,100
 31,48,Brave Warrior,btltbl.bin,310E,Resist 06 Unknown,64,100
 31,48,Brave Warrior,btltbl.bin,310F,Resist 07 Unknown,64,100
 31,48,Brave Warrior,btltbl.bin,3110,Resist 08 Percent HP,64,100
@@ -714,7 +714,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 32,49,Ifrit's Horn,btltbl.bin,3120,Resist 02 Fire,50,80
 32,49,Ifrit's Horn,btltbl.bin,3121,Resist 03 Blizzard,64,100
 32,49,Ifrit's Horn,btltbl.bin,3122,Resist 04 Thunder,64,100
-32,49,Ifrit's Horn,btltbl.bin,3123,Resist 05 Unknown,64,100
+32,49,Ifrit's Horn,btltbl.bin,3123,Resist 05 Dark,64,100
 32,49,Ifrit's Horn,btltbl.bin,3124,Resist 06 Unknown,64,100
 32,49,Ifrit's Horn,btltbl.bin,3125,Resist 07 Unknown,64,100
 32,49,Ifrit's Horn,btltbl.bin,3126,Resist 08 Percent HP,64,100
@@ -736,7 +736,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 33,50,Inferno Band,btltbl.bin,3136,Resist 02 Fire,50,80
 33,50,Inferno Band,btltbl.bin,3137,Resist 03 Blizzard,64,100
 33,50,Inferno Band,btltbl.bin,3138,Resist 04 Thunder,64,100
-33,50,Inferno Band,btltbl.bin,3139,Resist 05 Unknown,50,80
+33,50,Inferno Band,btltbl.bin,3139,Resist 05 Dark,50,80
 33,50,Inferno Band,btltbl.bin,313A,Resist 06 Unknown,64,100
 33,50,Inferno Band,btltbl.bin,313B,Resist 07 Unknown,64,100
 33,50,Inferno Band,btltbl.bin,313C,Resist 08 Percent HP,64,100
@@ -758,7 +758,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 34,51,White Fang,btltbl.bin,314C,Resist 02 Fire,64,100
 34,51,White Fang,btltbl.bin,314D,Resist 03 Blizzard,64,100
 34,51,White Fang,btltbl.bin,314E,Resist 04 Thunder,64,100
-34,51,White Fang,btltbl.bin,314F,Resist 05 Unknown,64,100
+34,51,White Fang,btltbl.bin,314F,Resist 05 Dark,64,100
 34,51,White Fang,btltbl.bin,3150,Resist 06 Unknown,64,100
 34,51,White Fang,btltbl.bin,3151,Resist 07 Unknown,64,100
 34,51,White Fang,btltbl.bin,3152,Resist 08 Percent HP,64,100
@@ -780,7 +780,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 35,52,Ray of Light,btltbl.bin,3162,Resist 02 Fire,64,100
 35,52,Ray of Light,btltbl.bin,3163,Resist 03 Blizzard,64,100
 35,52,Ray of Light,btltbl.bin,3164,Resist 04 Thunder,64,100
-35,52,Ray of Light,btltbl.bin,3165,Resist 05 Unknown,64,100
+35,52,Ray of Light,btltbl.bin,3165,Resist 05 Dark,64,100
 35,52,Ray of Light,btltbl.bin,3166,Resist 06 Unknown,64,100
 35,52,Ray of Light,btltbl.bin,3167,Resist 07 Unknown,64,100
 35,52,Ray of Light,btltbl.bin,3168,Resist 08 Percent HP,64,100
@@ -802,7 +802,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 36,53,Holy Circlet,btltbl.bin,3178,Resist 02 Fire,50,80
 36,53,Holy Circlet,btltbl.bin,3179,Resist 03 Blizzard,50,80
 36,53,Holy Circlet,btltbl.bin,317A,Resist 04 Thunder,50,80
-36,53,Holy Circlet,btltbl.bin,317B,Resist 05 Unknown,64,100
+36,53,Holy Circlet,btltbl.bin,317B,Resist 05 Dark,64,100
 36,53,Holy Circlet,btltbl.bin,317C,Resist 06 Unknown,64,100
 36,53,Holy Circlet,btltbl.bin,317D,Resist 07 Unknown,64,100
 36,53,Holy Circlet,btltbl.bin,317E,Resist 08 Percent HP,64,100
@@ -824,7 +824,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 37,54,Raven's Claw,btltbl.bin,318E,Resist 02 Fire,64,100
 37,54,Raven's Claw,btltbl.bin,318F,Resist 03 Blizzard,64,100
 37,54,Raven's Claw,btltbl.bin,3190,Resist 04 Thunder,64,100
-37,54,Raven's Claw,btltbl.bin,3191,Resist 05 Unknown,50,80
+37,54,Raven's Claw,btltbl.bin,3191,Resist 05 Dark,50,80
 37,54,Raven's Claw,btltbl.bin,3192,Resist 06 Unknown,64,100
 37,54,Raven's Claw,btltbl.bin,3193,Resist 07 Unknown,64,100
 37,54,Raven's Claw,btltbl.bin,3194,Resist 08 Percent HP,64,100
@@ -846,7 +846,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 38,55,Omega Arts,btltbl.bin,31A4,Resist 02 Fire,64,100
 38,55,Omega Arts,btltbl.bin,31A5,Resist 03 Blizzard,64,100
 38,55,Omega Arts,btltbl.bin,31A6,Resist 04 Thunder,64,100
-38,55,Omega Arts,btltbl.bin,31A7,Resist 05 Unknown,64,100
+38,55,Omega Arts,btltbl.bin,31A7,Resist 05 Dark,64,100
 38,55,Omega Arts,btltbl.bin,31A8,Resist 06 Unknown,64,100
 38,55,Omega Arts,btltbl.bin,31A9,Resist 07 Unknown,64,100
 38,55,Omega Arts,btltbl.bin,31AA,Resist 08 Percent HP,64,100
@@ -868,7 +868,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 39,56,EXP Earring,btltbl.bin,31BA,Resist 02 Fire,64,100
 39,56,EXP Earring,btltbl.bin,31BB,Resist 03 Blizzard,64,100
 39,56,EXP Earring,btltbl.bin,31BC,Resist 04 Thunder,64,100
-39,56,EXP Earring,btltbl.bin,31BD,Resist 05 Unknown,64,100
+39,56,EXP Earring,btltbl.bin,31BD,Resist 05 Dark,64,100
 39,56,EXP Earring,btltbl.bin,31BE,Resist 06 Unknown,64,100
 39,56,EXP Earring,btltbl.bin,31BF,Resist 07 Unknown,64,100
 39,56,EXP Earring,btltbl.bin,31C0,Resist 08 Percent HP,64,100
@@ -890,7 +890,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 40,57,A41,btltbl.bin,31D0,Resist 02 Fire,64,100
 40,57,A41,btltbl.bin,31D1,Resist 03 Blizzard,64,100
 40,57,A41,btltbl.bin,31D2,Resist 04 Thunder,64,100
-40,57,A41,btltbl.bin,31D3,Resist 05 Unknown,64,100
+40,57,A41,btltbl.bin,31D3,Resist 05 Dark,64,100
 40,57,A41,btltbl.bin,31D4,Resist 06 Unknown,64,100
 40,57,A41,btltbl.bin,31D5,Resist 07 Unknown,64,100
 40,57,A41,btltbl.bin,31D6,Resist 08 Percent HP,64,100
@@ -912,7 +912,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 41,58,EXP Ring,btltbl.bin,31E6,Resist 02 Fire,64,100
 41,58,EXP Ring,btltbl.bin,31E7,Resist 03 Blizzard,64,100
 41,58,EXP Ring,btltbl.bin,31E8,Resist 04 Thunder,64,100
-41,58,EXP Ring,btltbl.bin,31E9,Resist 05 Unknown,64,100
+41,58,EXP Ring,btltbl.bin,31E9,Resist 05 Dark,64,100
 41,58,EXP Ring,btltbl.bin,31EA,Resist 06 Unknown,64,100
 41,58,EXP Ring,btltbl.bin,31EB,Resist 07 Unknown,64,100
 41,58,EXP Ring,btltbl.bin,31EC,Resist 08 Percent HP,64,100
@@ -934,7 +934,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 42,59,EXP Bracelet,btltbl.bin,31FC,Resist 02 Fire,64,100
 42,59,EXP Bracelet,btltbl.bin,31FD,Resist 03 Blizzard,64,100
 42,59,EXP Bracelet,btltbl.bin,31FE,Resist 04 Thunder,64,100
-42,59,EXP Bracelet,btltbl.bin,31FF,Resist 05 Unknown,64,100
+42,59,EXP Bracelet,btltbl.bin,31FF,Resist 05 Dark,64,100
 42,59,EXP Bracelet,btltbl.bin,3200,Resist 06 Unknown,64,100
 42,59,EXP Bracelet,btltbl.bin,3201,Resist 07 Unknown,64,100
 42,59,EXP Bracelet,btltbl.bin,3202,Resist 08 Percent HP,64,100
@@ -956,7 +956,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 43,60,EXP Necklace,btltbl.bin,3212,Resist 02 Fire,64,100
 43,60,EXP Necklace,btltbl.bin,3213,Resist 03 Blizzard,64,100
 43,60,EXP Necklace,btltbl.bin,3214,Resist 04 Thunder,64,100
-43,60,EXP Necklace,btltbl.bin,3215,Resist 05 Unknown,64,100
+43,60,EXP Necklace,btltbl.bin,3215,Resist 05 Dark,64,100
 43,60,EXP Necklace,btltbl.bin,3216,Resist 06 Unknown,64,100
 43,60,EXP Necklace,btltbl.bin,3217,Resist 07 Unknown,64,100
 43,60,EXP Necklace,btltbl.bin,3218,Resist 08 Percent HP,64,100
@@ -978,7 +978,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 44,61,Firagun Band,btltbl.bin,3228,Resist 02 Fire,50,80
 44,61,Firagun Band,btltbl.bin,3229,Resist 03 Blizzard,64,100
 44,61,Firagun Band,btltbl.bin,322A,Resist 04 Thunder,64,100
-44,61,Firagun Band,btltbl.bin,322B,Resist 05 Unknown,64,100
+44,61,Firagun Band,btltbl.bin,322B,Resist 05 Dark,64,100
 44,61,Firagun Band,btltbl.bin,322C,Resist 06 Unknown,64,100
 44,61,Firagun Band,btltbl.bin,322D,Resist 07 Unknown,64,100
 44,61,Firagun Band,btltbl.bin,322E,Resist 08 Percent HP,64,100
@@ -1000,7 +1000,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 45,62,Blizzagun Band,btltbl.bin,323E,Resist 02 Fire,64,100
 45,62,Blizzagun Band,btltbl.bin,323F,Resist 03 Blizzard,50,80
 45,62,Blizzagun Band,btltbl.bin,3240,Resist 04 Thunder,64,100
-45,62,Blizzagun Band,btltbl.bin,3241,Resist 05 Unknown,64,100
+45,62,Blizzagun Band,btltbl.bin,3241,Resist 05 Dark,64,100
 45,62,Blizzagun Band,btltbl.bin,3242,Resist 06 Unknown,64,100
 45,62,Blizzagun Band,btltbl.bin,3243,Resist 07 Unknown,64,100
 45,62,Blizzagun Band,btltbl.bin,3244,Resist 08 Percent HP,64,100
@@ -1022,7 +1022,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 46,63,Thundagun Band,btltbl.bin,3254,Resist 02 Fire,64,100
 46,63,Thundagun Band,btltbl.bin,3255,Resist 03 Blizzard,64,100
 46,63,Thundagun Band,btltbl.bin,3256,Resist 04 Thunder,50,80
-46,63,Thundagun Band,btltbl.bin,3257,Resist 05 Unknown,64,100
+46,63,Thundagun Band,btltbl.bin,3257,Resist 05 Dark,64,100
 46,63,Thundagun Band,btltbl.bin,3258,Resist 06 Unknown,64,100
 46,63,Thundagun Band,btltbl.bin,3259,Resist 07 Unknown,64,100
 46,63,Thundagun Band,btltbl.bin,325A,Resist 08 Percent HP,64,100
@@ -1044,7 +1044,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 47,64,Ifrit Belt,btltbl.bin,326A,Resist 02 Fire,3C,60
 47,64,Ifrit Belt,btltbl.bin,326B,Resist 03 Blizzard,64,100
 47,64,Ifrit Belt,btltbl.bin,326C,Resist 04 Thunder,64,100
-47,64,Ifrit Belt,btltbl.bin,326D,Resist 05 Unknown,64,100
+47,64,Ifrit Belt,btltbl.bin,326D,Resist 05 Dark,64,100
 47,64,Ifrit Belt,btltbl.bin,326E,Resist 06 Unknown,64,100
 47,64,Ifrit Belt,btltbl.bin,326F,Resist 07 Unknown,64,100
 47,64,Ifrit Belt,btltbl.bin,3270,Resist 08 Percent HP,64,100
@@ -1066,7 +1066,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 48,65,Shiva Belt,btltbl.bin,3280,Resist 02 Fire,64,100
 48,65,Shiva Belt,btltbl.bin,3281,Resist 03 Blizzard,3C,60
 48,65,Shiva Belt,btltbl.bin,3282,Resist 04 Thunder,64,100
-48,65,Shiva Belt,btltbl.bin,3283,Resist 05 Unknown,64,100
+48,65,Shiva Belt,btltbl.bin,3283,Resist 05 Dark,64,100
 48,65,Shiva Belt,btltbl.bin,3284,Resist 06 Unknown,64,100
 48,65,Shiva Belt,btltbl.bin,3285,Resist 07 Unknown,64,100
 48,65,Shiva Belt,btltbl.bin,3286,Resist 08 Percent HP,64,100
@@ -1088,7 +1088,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 49,66,Ramuh Belt,btltbl.bin,3296,Resist 02 Fire,64,100
 49,66,Ramuh Belt,btltbl.bin,3297,Resist 03 Blizzard,64,100
 49,66,Ramuh Belt,btltbl.bin,3298,Resist 04 Thunder,3C,60
-49,66,Ramuh Belt,btltbl.bin,3299,Resist 05 Unknown,64,100
+49,66,Ramuh Belt,btltbl.bin,3299,Resist 05 Dark,64,100
 49,66,Ramuh Belt,btltbl.bin,329A,Resist 06 Unknown,64,100
 49,66,Ramuh Belt,btltbl.bin,329B,Resist 07 Unknown,64,100
 49,66,Ramuh Belt,btltbl.bin,329C,Resist 08 Percent HP,64,100
@@ -1110,7 +1110,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 50,67,Moogle Badge,btltbl.bin,32AC,Resist 02 Fire,64,100
 50,67,Moogle Badge,btltbl.bin,32AD,Resist 03 Blizzard,64,100
 50,67,Moogle Badge,btltbl.bin,32AE,Resist 04 Thunder,64,100
-50,67,Moogle Badge,btltbl.bin,32AF,Resist 05 Unknown,64,100
+50,67,Moogle Badge,btltbl.bin,32AF,Resist 05 Dark,64,100
 50,67,Moogle Badge,btltbl.bin,32B0,Resist 06 Unknown,64,100
 50,67,Moogle Badge,btltbl.bin,32B1,Resist 07 Unknown,64,100
 50,67,Moogle Badge,btltbl.bin,32B2,Resist 08 Percent HP,64,100
@@ -1132,7 +1132,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 51,68,Cosmic Arts,btltbl.bin,32C2,Resist 02 Fire,64,100
 51,68,Cosmic Arts,btltbl.bin,32C3,Resist 03 Blizzard,64,100
 51,68,Cosmic Arts,btltbl.bin,32C4,Resist 04 Thunder,64,100
-51,68,Cosmic Arts,btltbl.bin,32C5,Resist 05 Unknown,64,100
+51,68,Cosmic Arts,btltbl.bin,32C5,Resist 05 Dark,64,100
 51,68,Cosmic Arts,btltbl.bin,32C6,Resist 06 Unknown,64,100
 51,68,Cosmic Arts,btltbl.bin,32C7,Resist 07 Unknown,64,100
 51,68,Cosmic Arts,btltbl.bin,32C8,Resist 08 Percent HP,64,100
@@ -1154,7 +1154,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 52,69,Royal Crown,btltbl.bin,32D8,Resist 02 Fire,50,80
 52,69,Royal Crown,btltbl.bin,32D9,Resist 03 Blizzard,50,80
 52,69,Royal Crown,btltbl.bin,32DA,Resist 04 Thunder,50,80
-52,69,Royal Crown,btltbl.bin,32DB,Resist 05 Unknown,64,100
+52,69,Royal Crown,btltbl.bin,32DB,Resist 05 Dark,64,100
 52,69,Royal Crown,btltbl.bin,32DC,Resist 06 Unknown,64,100
 52,69,Royal Crown,btltbl.bin,32DD,Resist 07 Unknown,64,100
 52,69,Royal Crown,btltbl.bin,32DE,Resist 08 Percent HP,64,100
@@ -1176,7 +1176,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 53,70,Prime Cap,btltbl.bin,32EE,Resist 02 Fire,64,100
 53,70,Prime Cap,btltbl.bin,32EF,Resist 03 Blizzard,64,100
 53,70,Prime Cap,btltbl.bin,32F0,Resist 04 Thunder,64,100
-53,70,Prime Cap,btltbl.bin,32F1,Resist 05 Unknown,64,100
+53,70,Prime Cap,btltbl.bin,32F1,Resist 05 Dark,64,100
 53,70,Prime Cap,btltbl.bin,32F2,Resist 06 Unknown,64,100
 53,70,Prime Cap,btltbl.bin,32F3,Resist 07 Unknown,64,100
 53,70,Prime Cap,btltbl.bin,32F4,Resist 08 Percent HP,64,100
@@ -1198,7 +1198,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 54,71,Obsidian Ring,btltbl.bin,3304,Resist 02 Fire,64,100
 54,71,Obsidian Ring,btltbl.bin,3305,Resist 03 Blizzard,64,100
 54,71,Obsidian Ring,btltbl.bin,3306,Resist 04 Thunder,64,100
-54,71,Obsidian Ring,btltbl.bin,3307,Resist 05 Unknown,50,80
+54,71,Obsidian Ring,btltbl.bin,3307,Resist 05 Dark,50,80
 54,71,Obsidian Ring,btltbl.bin,3308,Resist 06 Unknown,64,100
 54,71,Obsidian Ring,btltbl.bin,3309,Resist 07 Unknown,64,100
 54,71,Obsidian Ring,btltbl.bin,330A,Resist 08 Percent HP,64,100
@@ -1220,7 +1220,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 55,72,A56,btltbl.bin,331A,Resist 02 Fire,64,100
 55,72,A56,btltbl.bin,331B,Resist 03 Blizzard,64,100
 55,72,A56,btltbl.bin,331C,Resist 04 Thunder,64,100
-55,72,A56,btltbl.bin,331D,Resist 05 Unknown,64,100
+55,72,A56,btltbl.bin,331D,Resist 05 Dark,64,100
 55,72,A56,btltbl.bin,331E,Resist 06 Unknown,64,100
 55,72,A56,btltbl.bin,331F,Resist 07 Unknown,64,100
 55,72,A56,btltbl.bin,3320,Resist 08 Percent HP,64,100
@@ -1242,7 +1242,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 56,73,A57,btltbl.bin,3330,Resist 02 Fire,64,100
 56,73,A57,btltbl.bin,3331,Resist 03 Blizzard,64,100
 56,73,A57,btltbl.bin,3332,Resist 04 Thunder,64,100
-56,73,A57,btltbl.bin,3333,Resist 05 Unknown,64,100
+56,73,A57,btltbl.bin,3333,Resist 05 Dark,64,100
 56,73,A57,btltbl.bin,3334,Resist 06 Unknown,64,100
 56,73,A57,btltbl.bin,3335,Resist 07 Unknown,64,100
 56,73,A57,btltbl.bin,3336,Resist 08 Percent HP,64,100
@@ -1264,7 +1264,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 57,74,A58,btltbl.bin,3346,Resist 02 Fire,64,100
 57,74,A58,btltbl.bin,3347,Resist 03 Blizzard,64,100
 57,74,A58,btltbl.bin,3348,Resist 04 Thunder,64,100
-57,74,A58,btltbl.bin,3349,Resist 05 Unknown,64,100
+57,74,A58,btltbl.bin,3349,Resist 05 Dark,64,100
 57,74,A58,btltbl.bin,334A,Resist 06 Unknown,64,100
 57,74,A58,btltbl.bin,334B,Resist 07 Unknown,64,100
 57,74,A58,btltbl.bin,334C,Resist 08 Percent HP,64,100
@@ -1286,7 +1286,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 58,75,A59,btltbl.bin,335C,Resist 02 Fire,64,100
 58,75,A59,btltbl.bin,335D,Resist 03 Blizzard,64,100
 58,75,A59,btltbl.bin,335E,Resist 04 Thunder,64,100
-58,75,A59,btltbl.bin,335F,Resist 05 Unknown,64,100
+58,75,A59,btltbl.bin,335F,Resist 05 Dark,64,100
 58,75,A59,btltbl.bin,3360,Resist 06 Unknown,64,100
 58,75,A59,btltbl.bin,3361,Resist 07 Unknown,64,100
 58,75,A59,btltbl.bin,3362,Resist 08 Percent HP,64,100
@@ -1308,7 +1308,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 59,76,A60,btltbl.bin,3372,Resist 02 Fire,64,100
 59,76,A60,btltbl.bin,3373,Resist 03 Blizzard,64,100
 59,76,A60,btltbl.bin,3374,Resist 04 Thunder,64,100
-59,76,A60,btltbl.bin,3375,Resist 05 Unknown,64,100
+59,76,A60,btltbl.bin,3375,Resist 05 Dark,64,100
 59,76,A60,btltbl.bin,3376,Resist 06 Unknown,64,100
 59,76,A60,btltbl.bin,3377,Resist 07 Unknown,64,100
 59,76,A60,btltbl.bin,3378,Resist 08 Percent HP,64,100
@@ -1330,7 +1330,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 60,77,A61,btltbl.bin,3388,Resist 02 Fire,64,100
 60,77,A61,btltbl.bin,3389,Resist 03 Blizzard,64,100
 60,77,A61,btltbl.bin,338A,Resist 04 Thunder,64,100
-60,77,A61,btltbl.bin,338B,Resist 05 Unknown,64,100
+60,77,A61,btltbl.bin,338B,Resist 05 Dark,64,100
 60,77,A61,btltbl.bin,338C,Resist 06 Unknown,64,100
 60,77,A61,btltbl.bin,338D,Resist 07 Unknown,64,100
 60,77,A61,btltbl.bin,338E,Resist 08 Percent HP,64,100
@@ -1352,7 +1352,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 61,78,A62,btltbl.bin,339E,Resist 02 Fire,64,100
 61,78,A62,btltbl.bin,339F,Resist 03 Blizzard,64,100
 61,78,A62,btltbl.bin,33A0,Resist 04 Thunder,64,100
-61,78,A62,btltbl.bin,33A1,Resist 05 Unknown,64,100
+61,78,A62,btltbl.bin,33A1,Resist 05 Dark,64,100
 61,78,A62,btltbl.bin,33A2,Resist 06 Unknown,64,100
 61,78,A62,btltbl.bin,33A3,Resist 07 Unknown,64,100
 61,78,A62,btltbl.bin,33A4,Resist 08 Percent HP,64,100
@@ -1374,7 +1374,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 62,79,A63,btltbl.bin,33B4,Resist 02 Fire,64,100
 62,79,A63,btltbl.bin,33B5,Resist 03 Blizzard,64,100
 62,79,A63,btltbl.bin,33B6,Resist 04 Thunder,64,100
-62,79,A63,btltbl.bin,33B7,Resist 05 Unknown,64,100
+62,79,A63,btltbl.bin,33B7,Resist 05 Dark,64,100
 62,79,A63,btltbl.bin,33B8,Resist 06 Unknown,64,100
 62,79,A63,btltbl.bin,33B9,Resist 07 Unknown,64,100
 62,79,A63,btltbl.bin,33BA,Resist 08 Percent HP,64,100
@@ -1396,7 +1396,7 @@ Record Index,Item Index,Accessory,File,Offset,Field,Value (HEX),Value
 63,80,A64,btltbl.bin,33CA,Resist 02 Fire,64,100
 63,80,A64,btltbl.bin,33CB,Resist 03 Blizzard,64,100
 63,80,A64,btltbl.bin,33CC,Resist 04 Thunder,64,100
-63,80,A64,btltbl.bin,33CD,Resist 05 Unknown,64,100
+63,80,A64,btltbl.bin,33CD,Resist 05 Dark,64,100
 63,80,A64,btltbl.bin,33CE,Resist 06 Unknown,64,100
 63,80,A64,btltbl.bin,33CF,Resist 07 Unknown,64,100
 63,80,A64,btltbl.bin,33D0,Resist 08 Percent HP,64,100
