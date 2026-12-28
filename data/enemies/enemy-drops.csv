@@ -1,0 +1,157 @@
+Enemy,File,Drop Table,Offset,Small Munny (+00),Medium Munny (+04),Large Munny (+08),Small HP (+0C),Large HP (+10),Small MP (+14),Large MP (+18),Drop 1 Chance (+1C),Drop 1 Item ID (+20),Drop 2 Chance (+24),Drop 2 Item ID (+28),Drop 3 Chance (+2C),Drop 3 Item ID (+30)
+Shadow,xa_ex_2020.mdls,Drop Table (All other rooms),2C7C4,4,0,0,1,0,0,0,0.01,1,0,0,0.03,233
+Shadow,xa_ex_2020.mdls,Drop Table (Awakening),2C7F8,0,0,0,3,0,0,0,0,0,0,0,0,0
+Shadow,xa_ex_2020.mdls,Drop Table (Destiny Islands),2C82C,0,0,0,4,0,0,0,0.05,1,0,0,0,0
+Shadow,xa_ex_2020.mdls,Drop Table (World of Chaos),2C860,0,0,0,8,0,0,0,0.1,6,0,0,0,0
+Shadow (Halloween Town),xa_ex_2021.mdls,Drop Table (All other rooms),2C7C4,4,0,0,1,0,0,0,0.01,1,0,0,0.03,233
+Shadow (Halloween Town),xa_ex_2021.mdls,Drop Table (Awakening),2C7F8,0,0,0,3,0,0,0,0,0,0,0,0,0
+Shadow (Halloween Town),xa_ex_2021.mdls,Drop Table (Destiny Islands),2C82C,0,0,0,4,0,0,0,0.05,1,0,0,0,0
+Shadow (Halloween Town),xa_ex_2021.mdls,Drop Table (World of Chaos),2C860,0,0,0,8,0,0,0,0.1,6,0,0,0,0
+Shadow,xa_ex_2022.mdls,Drop Table (All other rooms),2C7C4,4,0,0,1,0,0,0,0.01,1,0,0,0.03,233
+Shadow,xa_ex_2022.mdls,Drop Table (Awakening),2C7F8,0,0,0,3,0,0,0,0,0,0,0,0,0
+Shadow,xa_ex_2022.mdls,Drop Table (Destiny Islands),2C82C,0,0,0,4,0,0,0,0.05,1,0,0,0,0
+Shadow,xa_ex_2022.mdls,Drop Table (World of Chaos),2C860,0,0,0,8,0,0,0,0.1,6,0,0,0,0
+Soldier,xa_ex_2010.mdls,Drop Table,6220C,3,1,0,2,0,0,0,0.02,1,0.01,17,0.06,236
+Powerwild,xa_ex_2030.mdls,Drop Table,5417C,4,0,0,3,0,0,0,0.02,1,0.005,18,0.04,238
+Powerwild,xa_ex_2030.mdls,Drop Table (Slip on banana peel),541B0,20,5,0,0,0,0,0,0.2,3,0.04,7,0.04,238
+Bouncywild,xa_ex_2040.mdls,Drop Table,6813C,15,2,0,0,0,1,0,0.02,2,0.01,18,0.08,238
+Bouncywild,xa_ex_2040.mdls,Drop Table (Slip on banana peel),68170,20,5,0,0,0,0,0,0.2,3,0.04,7,0.08,238
+Large Body,xa_ex_2050.mdls,Drop Table,9B3FC,15,0,1,8,0,0,0,0.04,2,0.01,18,0.1,236
+Fat Bandit,xa_ex_2060.mdls,Drop Table,8CB7C,1,2,0,10,1,0,0,0.04,2,0.01,22,0.08,242
+Fat Bandit,xa_ex_2060.mdls,Drop Table (Hit belly while inhaling),8CBB0,2,4,0,15,1,0,0,0.04,4,0.02,22,0.08,242
+Fat Bandit,xa_ex_2060.mdls,Drop Table (Gravity while inhaling),8CBE4,0,0,0,10,0,0,0,0,0,0,0,0,0
+Sea Neon,xa_ex_2070.mdls,Drop Table,50C3C,0,1,0,0,0,1,2,0.005,3,0.001,25,0.02,244
+Sheltering Zone,xa_ex_2080.mdls,Drop Table,5CA9C,2,3,1,0,0,5,5,0.04,3,0.01,25,0.08,244
+Bandit,xa_ex_2090.mdls,Drop Table,804EC,1,1,0,4,0,0,0,0.02,1,0.005,18,0.04,242
+Pirate,xa_ex_2100.mdls,Drop Table,79CCC,6,0,0,4,0,0,0,0.02,2,0.01,6,0.04,239
+Red Nocturne,xa_ex_2110.mdls,Drop Table,5BAAC,1,0,0,0,0,4,0,0.01,3,0.005,21,0.06,241
+Blue Rhapsody,xa_ex_2120.mdls,Drop Table,5083C,0,0,0,1,0,5,0,0.01,3,0.005,24,0.12,243
+Yellow Opera,xa_ex_2130.mdls,Drop Table,590AC,4,0,0,0,0,1,1,0.01,3,0.005,27,0.06,245
+Green Requiem,xa_ex_2140.mdls,Drop Table,5DDDC,0,0,0,4,0,1,1,0.04,3,0.005,18,0.1,248
+Wizard,xa_ex_2150.mdls,Drop Table,FAF0C,0,0,0,0,0,10,3,0.02,3,0.002,115,0.02,247
+Wizard (Halloween Town),xa_ex_2151.mdls,Drop Table,FAF0C,0,0,0,0,0,10,3,0.02,3,0.002,115,0.02,247
+Air Soldier,xa_ex_2160.mdls,Drop Table,68FCC,1,1,0,4,0,0,0,0.02,1,0.01,2,0.04,237
+Pot Spider (Light Red),xa_ex_2170.mdls,Drop Table,36D8C,8,0,0,0,0,0,0,0.01,142,0.005,143,0.01,253
+Pot Spider (Dark Red),xa_ex_2172.mdls,Drop Table,36D8C,8,0,0,0,0,0,0,0.01,142,0.005,143,0.01,253
+Barrel Spider (Light Brown),xa_ex_2180.mdls,Drop Table,306EC,3,4,0,0,0,0,0,0.01,143,0.005,144,0.01,253
+Barrel Spider (Dark Brown),xa_ex_2182.mdls,Drop Table,306EC,3,4,0,0,0,0,0,0.01,143,0.005,144,0.01,253
+Barrel Spider (Darker Brown),xa_ex_2184.mdls,Drop Table,306EC,3,4,0,0,0,0,0,0.01,143,0.005,144,0.01,253
+Pot Scorpion,xa_ex_2190.mdls,Drop Table,96EDC,0,0,0,20,3,0,0,0,0,0,0,0.2,157
+Pot Scorpion,xa_ex_2190.mdls,Drop Table (Break 11th Pot),96F10,20,3,1,0,0,0,0,0.2,253,0,0,0.35,157
+Red Pot (Hidden Pot Scorpion),xa_ex_2191.mdls,Drop Table,1AE80,20,3,1,0,0,0,0,0,0,0,0,0.1,157
+Wight Knight,xa_ex_2200.mdls,Drop Table,5A23C,0,0,0,5,0,0,0,0.01,2,0.005,6,0.02,234
+Wight Knight (Halloween Town),xa_ex_2201.mdls,Drop Table,5A23C,0,0,0,5,0,0,0,0.01,2,0.005,6,0.02,234
+Air Pirate,xa_ex_2210.mdls,Drop Table,6B8CC,0,2,1,0,1,0,0,0.02,2,0.01,6,0.04,239
+Gargoyle,xa_ex_2220.mdls,Drop Table,71BDC,0,0,0,0,0,0,4,0.01,3,0.005,7,0.02,234
+Gargoyle (Halloween Town),xa_ex_2221.mdls,Drop Table,71BDC,0,0,0,0,0,0,4,0.01,3,0.005,7,0.02,234
+Search Ghost,xa_ex_2230.mdls,Drop Table,6924C,0,0,0,0,1,1,2,0.02,2,0.01,6,0.04,249
+Search Ghost (Halloween Town),xa_ex_2231.mdls,Drop Table,6924C,0,0,0,0,1,1,2,0.02,2,0.01,6,0.04,249
+Aquatank,xa_ex_2240.mdls,Drop Table,11329C,2,0,3,3,1,0,0,0.04,6,0.01,28,0.08,246
+Screwdiver,xa_ex_2250.mdls,Drop Table,6652C,1,2,0,5,0,0,0,0.02,2,0.002,28,0.04,246
+Chimera,xa_ex_2260.mdls,Drop Table,F6DCC,0,0,0,20,5,0,0,0,0,0,0,0.35,12
+Chimera,xa_ex_2260.mdls,Drop Table (Knock back 3 heads),F6E00,10,0,0,0,0,0,0,0,0,0,0,0,0
+Chimera,xa_ex_2260.mdls,Drop Table (Knock back 6 heads),F6E34,15,0,1,0,0,0,0,0,0,0,0,0.2,12
+Chimera,xa_ex_2260.mdls,Drop Table (Knock back 9 heads),F6E68,20,0,2,0,0,0,0,0,0,0,0,0.4,12
+Battleship,xa_ex_2270.mdls,Drop Table,10045C,0,0,0,5,1,5,2,0.005,4,0,0,0.04,239
+Battleship,xa_ex_2270.mdls,Drop Table (Destroy parts),100490,15,0,2,0,0,0,0,0.01,4,0.01,34,0.08,239
+Darkball,xa_ex_2280.mdls,Drop Table,429A8,1,1,0,10,0,0,0,0.01,2,0,0,0.01,235
+Darkball,xa_ex_2280.mdls,Drop Table (World of Chaos),429DC,0,0,0,0,0,15,0,0.1,7,0,0,0,0
+Darkball (Halloween Town),xa_ex_2281.mdls,Drop Table,429A8,1,1,0,10,0,0,0,0.01,2,0,0,0.01,235
+Darkball (Halloween Town),xa_ex_2281.mdls,Drop Table (World of Chaos),429DC,0,0,0,0,0,15,0,0.1,7,0,0,0,0
+Darkball,xa_ex_2282.mdls,Drop Table,429A8,1,1,0,10,0,0,0,0.01,2,0,0,0.01,235
+Darkball,xa_ex_2282.mdls,Drop Table (World of Chaos),429DC,0,0,0,0,0,15,0,0.1,7,0,0,0,0
+Invisible,xa_ex_2290.mdls,Drop Table,86CDC,0,0,0,0,3,0,1,0.02,2,0,0,0.04,252
+Invisible,xa_ex_2290.mdls,Drop Table (World of Chaos),86D10,0,0,0,0,3,0,3,0.05,4,0,0,0,0
+Invisible,xa_ex_2292.mdls,Drop Table,86CDC,0,0,0,0,3,0,1,0.02,2,0,0,0.04,252
+Invisible,xa_ex_2292.mdls,Drop Table (World of Chaos),86D10,0,0,0,0,3,0,3,0.05,4,0,0,0,0
+Behemoth,xa_ex_2310.mdls,Drop Table,F7FA8,10,0,5,10,5,10,5,0.2,253,0.05,55,0,0
+Behemoth,xa_ex_2311.mdls,Drop Table,F7FA8,10,0,5,10,5,10,5,0.2,253,0.05,55,0,0
+Behemoth,xa_ex_2312.mdls,Drop Table,F7FA8,10,0,5,10,5,10,5,0.2,253,0.05,55,0,0
+Wyvern,xa_ex_2320.mdls,Drop Table,53A1C,0,0,0,0,3,0,0,0.02,2,0.005,4,0.02,240
+Angel Star,xa_ex_2330.mdls,Drop Table,A87D0,0,3,1,0,0,5,3,0.02,3,0,0,0.04,252
+Defender,xa_ex_2340.mdls,Drop Table,A946C,10,2,2,0,0,20,0,0.01,4,0.002,131,0.02,250
+White Mushroom (Halloween Town),xa_ex_2350.mdls,Drop Table (Different spells Fire last),6ED34,0,0,0,0,0,0,30,1,241,0,0,0.1,251
+White Mushroom (Halloween Town),xa_ex_2350.mdls,Drop Table (Different spells Blizzard last),6ED68,0,0,0,0,0,0,30,1,243,0,0,0.1,251
+White Mushroom (Halloween Town),xa_ex_2350.mdls,Drop Table (Different spells Thunder last),6ED9C,0,0,0,0,0,0,50,1,245,0,0,0.1,251
+White Mushroom (Halloween Town),xa_ex_2350.mdls,Drop Table (Different spells Cure last),6EDD0,0,0,0,0,0,0,50,1,248,0,0,0.1,251
+White Mushroom (Halloween Town),xa_ex_2350.mdls,Drop Table (Different spells Gravity last),6EE04,0,0,0,0,0,0,70,1,233,0,0,0.1,251
+White Mushroom (Halloween Town),xa_ex_2350.mdls,Drop Table (Different spells Stop last),6EE38,0,0,0,0,0,0,70,1,238,0,0,0.1,251
+White Mushroom (Halloween Town),xa_ex_2350.mdls,Drop Table (Different spells Aero last),6EE6C,0,0,0,0,0,0,70,1,236,0,0,0.1,251
+White Mushroom (Halloween Town),xa_ex_2350.mdls,Drop Table (Same spells Fire),6EEA0,0,0,0,0,0,0,30,1,158,0.1,242,0.2,251
+White Mushroom (Halloween Town),xa_ex_2350.mdls,Drop Table (Same spells Blizzard),6EED4,0,0,0,0,0,0,30,1,159,0.1,244,0.2,251
+White Mushroom (Halloween Town),xa_ex_2350.mdls,Drop Table (Same spells Thunder),6EF08,0,0,0,0,0,0,50,1,160,0.1,246,0.2,251
+White Mushroom (Halloween Town),xa_ex_2350.mdls,Drop Table (Same spells Cure),6EF3C,0,0,0,0,0,0,50,1,161,0.1,249,0.2,251
+White Mushroom (Halloween Town),xa_ex_2350.mdls,Drop Table (Same spells Gravity),6EF70,0,0,0,0,0,0,70,1,162,0.1,234,0.2,251
+White Mushroom (Halloween Town),xa_ex_2350.mdls,Drop Table (Same spells Stop),6EFA4,0,0,0,0,0,0,70,1,163,0.1,239,0.2,251
+White Mushroom (Halloween Town),xa_ex_2350.mdls,Drop Table (Same spells Stop),6EFD8,0,0,0,0,0,0,70,1,164,0.1,237,0.2,251
+White Mushroom,xa_ex_2351.mdls,Drop Table (Different spells Fire last),6ED34,0,0,0,0,0,0,30,1,241,0,0,0.1,251
+White Mushroom,xa_ex_2351.mdls,Drop Table (Different spells Blizzard last),6ED68,0,0,0,0,0,0,30,1,243,0,0,0.1,251
+White Mushroom,xa_ex_2351.mdls,Drop Table (Different spells Thunder last),6ED9C,0,0,0,0,0,0,50,1,245,0,0,0.1,251
+White Mushroom,xa_ex_2351.mdls,Drop Table (Different spells Cure last),6EDD0,0,0,0,0,0,0,50,1,248,0,0,0.1,251
+White Mushroom,xa_ex_2351.mdls,Drop Table (Different spells Gravity last),6EE04,0,0,0,0,0,0,70,1,233,0,0,0.1,251
+White Mushroom,xa_ex_2351.mdls,Drop Table (Different spells Stop last),6EE38,0,0,0,0,0,0,70,1,238,0,0,0.1,251
+White Mushroom,xa_ex_2351.mdls,Drop Table (Different spells Aero last),6EE6C,0,0,0,0,0,0,70,1,236,0,0,0.1,251
+White Mushroom,xa_ex_2351.mdls,Drop Table (Same spells Fire),6EEA0,0,0,0,0,0,0,30,1,158,0.1,242,0.2,251
+White Mushroom,xa_ex_2351.mdls,Drop Table (Same spells Blizzard),6EED4,0,0,0,0,0,0,30,1,159,0.1,244,0.2,251
+White Mushroom,xa_ex_2351.mdls,Drop Table (Same spells Thunder),6EF08,0,0,0,0,0,0,50,1,160,0.1,246,0.2,251
+White Mushroom,xa_ex_2351.mdls,Drop Table (Same spells Cure),6EF3C,0,0,0,0,0,0,50,1,161,0.1,249,0.2,251
+White Mushroom,xa_ex_2351.mdls,Drop Table (Same spells Gravity),6EF70,0,0,0,0,0,0,70,1,162,0.1,234,0.2,251
+White Mushroom,xa_ex_2351.mdls,Drop Table (Same spells Stop),6EFA4,0,0,0,0,0,0,70,1,163,0.1,239,0.2,251
+White Mushroom,xa_ex_2351.mdls,Drop Table (Same spells Stop),6EFD8,0,0,0,0,0,0,70,1,164,0.1,237,0.2,251
+Black Fungi,xa_ex_2380.mdls,Drop Table,7C384,5,0,0,0,0,0,0,0,0,0,0,0,0
+Black Fungi,xa_ex_2380.mdls,Drop Table (Combo Finish 18% Chance),7C3B8,50,0,0,0,0,0,0,0.2,251,0,0,0,0
+Black Fungi,xa_ex_2380.mdls,Drop Table (Combo Finish 2% Chance),7C3EC,0,0,20,0,0,0,0,1,251,0,0,1,167
+Black Fungi (Halloween Town),xa_ex_2381.mdls,Drop Table,7C384,5,0,0,0,0,0,0,0,0,0,0,0,0
+Black Fungi (Halloween Town),xa_ex_2381.mdls,Drop Table (Combo Finish 18% Chance),7C3B8,50,0,0,0,0,0,0,0.2,251,0,0,0,0
+Black Fungi (Halloween Town),xa_ex_2381.mdls,Drop Table (Combo Finish 2% Chance),7C3EC,0,0,20,0,0,0,0,1,251,0,0,1,167
+Rare Truffle,xa_ex_2390.mdls,Drop Table (Juggle 10 Times),68134,0,0,0,0,0,0,0,0,0,0.2,251,0,0
+Rare Truffle,xa_ex_2390.mdls,Drop Table (Juggle 50 Times),68204,0,0,0,0,0,0,0,1,4,0.4,251,1,165
+Rare Truffle,xa_ex_2390.mdls,Drop Table (Juggle 100 Times),68308,0,0,0,0,0,0,0,1,8,1,251,1,166
+Rare Truffle (Halloween Town),xa_ex_2391.mdls,Drop Table (Juggle 10 Times),68134,0,0,0,0,0,0,0,0,0,0.2,251,0,0
+Rare Truffle (Halloween Town),xa_ex_2391.mdls,Drop Table (Juggle 50 Times),68204,0,0,0,0,0,0,0,1,4,0.4,251,1,165
+Rare Truffle (Halloween Town),xa_ex_2391.mdls,Drop Table (Juggle 100 Times),68308,0,0,0,0,0,0,0,1,8,1,251,1,166
+Pink Agaricus,xa_ex_2410.mdls,"Drop Table (10, 20, and 30 hits)",8A8A4,10,0,0,0,0,0,0,0,0,1,1,0,0
+Pink Agaricus,xa_ex_2410.mdls,"Drop Table (40, 50, and 60 hits)",8A8D8,0,10,0,0,0,0,0,0,0,1,2,0.1,155
+Pink Agaricus,xa_ex_2410.mdls,"Drop Table (70, 80, and 90 hits)",8A90C,0,0,5,0,0,0,0,0,0,1,3,0.2,155
+Pink Agaricus,xa_ex_2410.mdls,Drop Table (100 hits),8A940,30,10,5,0,0,0,0,1,251,1,70,1,155
+Neoshadow,xa_ex_2420.mdls,Drop Table (1st-6th defeated),91230,0,0,0,0,0,0,5,0,0,0,0,0,0
+Neoshadow,xa_ex_2420.mdls,Drop Table (7th defeated),91264,0,0,0,20,5,0,0,0,0,0,0,0.35,16
+Stealth Soldier,xa_ex_2430.mdls,Drop Table,7492C,0,0,0,0,0,20,10,0,0,0,0,0.35,11
+Gigas Shadow,xa_ex_2440.mdls,Drop Table (1 defeated),31940,5,0,0,0,0,0,0,0.1,233,0,0,0,0
+Gigas Shadow,xa_ex_2440.mdls,Drop Table (2 defeated),31974,10,0,0,0,0,0,0,0.2,233,0,0,0,0
+Gigas Shadow,xa_ex_2440.mdls,Drop Table (3 defeated),319A8,15,0,0,0,0,0,5,0.35,233,0,0,0.1,9
+Gigas Shadow,xa_ex_2440.mdls,Drop Table (4 defeated),319DC,20,0,0,0,0,0,10,0.5,233,0,0,0.2,9
+Gigas Shadow,xa_ex_2440.mdls,Drop Table (5 defeated),31A10,25,0,0,0,0,0,15,1,233,0,0,0.35,9
+Gigas Shadow,xa_ex_2440.mdls,Drop Table (6 defeated),31A44,25,0,3,0,0,0,20,1,233,0,0,0.5,9
+Gigas Shadow,xa_ex_2440.mdls,Drop Table (7 defeated),31A78,25,0,3,0,0,0,20,1,233,1,9,1,9
+Sniperwild,xa_ex_2450.mdls,Drop Table (Slip on banana),95880,20,0,0,0,0,0,0,0.2,3,0,0,0,0
+Sniperwild,xa_ex_2450.mdls,Drop Table (???),958B4,20,5,0,0,0,0,0,0,0,0,0,0,0
+Sniperwild,xa_ex_2450.mdls,Drop Table (1st-5th defeated),958E8,0,0,0,3,0,0,0,0,0,0,0,0,0
+Sniperwild,xa_ex_2450.mdls,Drop Table (7th-11th defeated),9591C,0,0,0,0,0,3,0,0,0,0,0,0,0
+Sniperwild,xa_ex_2450.mdls,Drop Table (13th-17th defeated),95950,0,0,0,0,1,0,0,0,0,0,0,0,0
+Sniperwild,xa_ex_2450.mdls,Drop Table (19th-23rd defeated),95984,0,0,0,0,0,0,1,0,0,0,0,0,0
+Sniperwild,xa_ex_2450.mdls,Drop Table (25th-29th defeated),959B8,5,0,0,0,0,0,0,0,0,0,0,0,0
+Sniperwild,xa_ex_2450.mdls,Drop Table (6th defeated),959EC,20,0,0,6,0,0,0,1,1,0,0,0.35,10
+Sniperwild,xa_ex_2450.mdls,Drop Table (12th defeated),95A20,25,0,0,0,0,6,0,1,142,0,0,0.5,10
+Sniperwild,xa_ex_2450.mdls,Drop Table (18th defeated),95A54,25,0,1,0,2,0,0,1,2,0,0,0.6,10
+Sniperwild,xa_ex_2450.mdls,Drop Table (24th defeated),95A88,25,0,2,0,0,0,2,1,143,0,0,1,10
+Sniperwild,xa_ex_2450.mdls,Drop Table (30th defeated),95ABC,30,0,3,0,0,0,0,0,0,1,10,1,10
+Black Ballade,xa_ex_2460.mdls,Drop Table (Correct choice),381CC,10,0,0,5,0,0,0,0,0,0,0,0.1,14
+Black Ballade,xa_ex_2460.mdls,Drop Table (Correct choice 4 times),38200,0,0,0,0,0,20,10,0,0,0,0,1,14
+Grand Ghost,xa_ex_2470.mdls,Drop Table,7047C,0,0,0,0,0,0,20,0,0,0,0,1,13
+Grand Ghost,xa_ex_2470.mdls,Drop Table (Deflect attack or attack while stunned),704B0,0,0,0,0,0,6,2,0.2,1,0,0,0,0
+Grand Ghost,xa_ex_2470.mdls,Drop Table (Use Gravity),704E4,0,0,0,0,0,8,0,0.3,2,0,0,0,0
+Grand Ghost,xa_ex_2470.mdls,Drop Table (Use Stop),70518,0,0,0,0,0,8,0,0.2,2,0,0,0,0
+Grand Ghost,xa_ex_2470.mdls,Drop Table (Stun it),7054C,0,0,0,0,0,4,4,0.3,3,0,0,0,0
+Grand Ghost,xa_ex_2470.mdls,Drop Table (Use combo),70580,0,0,0,0,0,4,4,0.2,1,0,0,0,0
+Grand Ghost,xa_ex_2470.mdls,Drop Table (Use a Potion),705B4,0,0,0,4,0,0,0,0,0,0,0,0,0
+Grand Ghost,xa_ex_2470.mdls,Drop Table (Use a Hi-Potion),705E8,0,0,0,8,0,0,0,0,0,0,0,0,0
+Grand Ghost,xa_ex_2470.mdls,Drop Table (Use a Mega-Potion),7061C,0,0,0,8,3,0,0,0.05,13,0,0,0,0
+Grand Ghost,xa_ex_2470.mdls,Drop Table (Use an Ether),70650,0,0,0,0,0,8,0,0,0,0,0,0,0
+Grand Ghost,xa_ex_2470.mdls,Drop Table (Use a Mega-Ether),70684,0,0,0,0,0,12,3,0,0,0,0,0.1,13
+Grand Ghost,xa_ex_2470.mdls,Drop Table (Use an Elixir),706B8,10,5,0,0,0,0,0,0,0,0,0,0.35,13
+Grand Ghost,xa_ex_2470.mdls,Drop Table (Use a Megalixir),706EC,20,0,5,0,0,0,0,0,0,0.2,13,1,13
+Jet Balloon,xa_ex_2480.mdls,Drop Table,EC06C,40,0,0,0,0,0,0,0,0,0.2,15,1,15
+Jet Balloon,xa_ex_2480.mdls,Drop Table (When player has less than 100 Munny),EC0A0,0,0,5,0,0,0,0,0,0,0,0,0,0
+Glut,xa_lm_3030.mdls,Drop Table,AB2FC,0,0,0,0,0,0,0,1,2,0.8,3,0.3,6
+Bit Sniper,xa_ew_2010.mdls,Drop Table,2CE50,0,0,0,0,3,0,0,0,0,0,0,0,0
